@@ -102,3 +102,6 @@ returns and releases runtime leases. A generation or preview never saves a
 workspace automatically. Request-wide controls invalidate existing takes in
 the UI; changing just one turn invalidates that turn. Normalization is not baked
 into individual takes, so assembly does not normalize them twice.
+
+Original Hangry Labs material in this document is available under
+[Apache 2.0-NC](../LICENSE-HANGRY-LABS).

@@ -898,3 +898,9 @@ source for the bundled copyleft Python/eSpeak components, Debian source
 provenance, and reproducible build inputs under `/app/third_party`. Run
 `task compliance-test` to verify that bundle locally. This documentation
 records technical provenance and is not legal advice.
+
+### Hangry Labs documentation
+
+[Apache 2.0-NC](LICENSE-HANGRY-LABS) applies to the original Hangry Labs material
+in the standalone documents listed there. See the existing project and
+third-party notices for the licenses of code, models and dependencies.
